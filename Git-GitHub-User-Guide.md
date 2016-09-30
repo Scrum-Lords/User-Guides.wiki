@@ -9,7 +9,14 @@ Git is an open source distributed version control system that facilitates GitHub
 
 **$ git config --global user.email “[email]”** – sets the email you want attached to your commits.
 
-**$ git config --global color.ui auto** – enables helpful colorization of command line output.
+**$ git config --global color.ui auto** – enables helpful colorization of command line output.  
+
+###Creating Repositories
+
+**$ git init [project-name]** – Creates a new local repository with the specified name.
+
+**$ git clone [url]** – Downloads a project and its entire version history.
+
 
 
 
