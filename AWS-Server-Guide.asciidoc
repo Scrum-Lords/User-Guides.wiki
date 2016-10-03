@@ -1,0 +1,9 @@
+### AWS Server Guide
+
+## Step 1
+
+Sign into your AWS account and select open console.
+
+Once on the Amazon Web Services page select EC2
+
+When in the EC2 Dashboard select new instance
