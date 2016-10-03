@@ -33,7 +33,7 @@ Git is an open source distributed version control system that facilitates GitHub
 
 ###Group Changes
 
-**$ git branch - Lists all local branches in the current repository.
+**$ git branch** - Lists all local branches in the current repository.
 
 **$ git branch [branch-name]** - creates a new branch.  
 
@@ -53,9 +53,33 @@ Git is an open source distributed version control system that facilitates GitHub
 
 **$ git stash list** - lists all stashed changesets.
 
-**$ git stash drop** - discards the most recently stashed changeset.
+**$ git stash drop** - discards the most recently stashed changeset.  
 
+###Review History
 
+**$ git log** - lists version history for the current branch.
+
+**$ git log --follow [file]** - lists version history for a file, including renames.
+
+**$ git diff [first-branch]...[second-branch]** - shows content differences between two branches.
+
+**$ git show [commit]** - outputs metadata and content changes of the specified commit.  
+
+###Redo Commits
+
+**$ git reset [commit]** - undoes all commits after [commit], preserving changes locally.
+
+**$ git reset --hard [commit]** - discards all history and changes back to the specified commit.  
+
+###Synchronize changes
+
+**$ git fetch** - [bookmark]** - downloads all history from the repository bookmark.
+
+**$ git merge [bookmark]/[branch]** - combines bookmark's branch into current local branch.
+
+**$ git push[alias] [branch]** - uploads all local branch commits to GitHub.
+
+**$ git pull** - downloads bookmark history and incorporates changes.
 
 
 
