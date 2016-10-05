@@ -15,12 +15,12 @@
 * import java.sql.*; for regular JDBC programs
 * import java.math.*; for Big Decimal and Big Integer support.
 
-****Register JDBC Driver:
-* Class.forName(); Example: Class.forName(“oracle.jdbc.driver.OracleDriver”);
+**Register JDBC Driver:**
+* _Class.forName();_ Example: Class.forName(“oracle.jdbc.driver.OracleDriver”);
 * DriverManager.registerDriver(); Example: DriverManager.registerDriver( mydriver );
 
-****Database URL Formation
+**Database URL Formation:**
 * DriverManager.getConnection();
 
-****Create Connection Object
+**Create Connection Object:**
 * DriverManager.getConnection();
