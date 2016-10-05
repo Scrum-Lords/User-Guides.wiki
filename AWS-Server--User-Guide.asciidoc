@@ -7,3 +7,6 @@ Once on the Amazon Web Services page select EC2
 When in the EC2 Dashboard select new instance
 
 ## Step 1
+
+* From the AWS dashboard, select EC2 to open the EC2 console
+* Go to the navigation bar at the top and select a region, the region selected is a key pair, when you launch in a specific region you need the key pair for that region to see any instances you have created
