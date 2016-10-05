@@ -1,3 +1,4 @@
+# Important Database Commands 
 # Common Databases
 * MySQL DB
 * PostgreSQL DB
@@ -7,3 +8,4 @@
 * JDBC-Native API
 * JDBC-Net pure Java
 *100% Pure Java
+## Connecting to Database
