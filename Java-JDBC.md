@@ -11,7 +11,7 @@
 *100% Pure Java
 
 ## Connecting to Database
-****Import JDBC Packages:
+**Import JDBC Packages:**
 * import java.sql.*; for regular JDBC programs
 * import java.math.*; for Big Decimal and Big Integer support.
 
