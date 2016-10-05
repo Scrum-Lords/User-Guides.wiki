@@ -1,10 +1,9 @@
-# Important Database Commands 
-# Common Databases
+# Common Databases used:
 * MySQL DB
 * PostgreSQL DB
 * Oracle DB
 
-# JDBC Driver Types
+# JDBC Driver Types:
 * JDBC-ODBC Bridge Driver
 * JDBC-Native API
 * JDBC-Net pure Java
@@ -16,11 +15,11 @@
 * import java.math.*; for Big Decimal and Big Integer support.
 
 **Register JDBC Driver:**
-* _Class.forName();_ Example: Class.forName(“oracle.jdbc.driver.OracleDriver”);
-* DriverManager.registerDriver(); Example: DriverManager.registerDriver( mydriver );
+* _Class.forName();_  Example: Class.forName(“oracle.jdbc.driver.OracleDriver”);
+* _DriverManager.registerDriver();_  Example: DriverManager.registerDriver( mydriver );
 
 **Database URL Formation:**
-* DriverManager.getConnection();
+* _DriverManager.getConnection();_
 
 **Create Connection Object:**
-* DriverManager.getConnection();
+* _DriverManager.getConnection();_
