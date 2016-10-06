@@ -7,7 +7,7 @@
 * JDBC-ODBC Bridge Driver
 * JDBC-Native API
 * JDBC-Net pure Java
-*100% Pure Java
+* 100% Pure Java
 
 # Connecting to Database
 **Import JDBC Packages:**
@@ -32,8 +32,8 @@ Example: DriverManager.registerDriver( mydriver );
 * CallableStatments (use when accessing database stored procedures and is able to accept runtime input parameters)
 
 #Type of ResultSet
-* ResultSet.Type_FORWARD_ONLY (The cursor can only move forward in the result set)
-* ResultSet.TYPE_SCROLL_INSENSITIVE (the cursor can move both forward and backward, and the result set is not sensitive to changes made by others to the database that occurred after result set is created)
-* ResultSet.TYPE_scroll_SENSITIVE (he cursor can move both forward and backward, and the result set is sensitive to changes made by others to the database that occurred after result set is created)
+* _ResultSet.Type_FORWARD_ONLY_ (The cursor can only move forward in the result set)
+* _ResultSet.TYPE_SCROLL_INSENSITIVE_ (the cursor can move both forward and backward, and the result set is not sensitive to changes made by others to the database that occurred after result set is created)
+* _ResultSet.TYPE_scroll_SENSITIVE_ (he cursor can move both forward and backward, and the result set is sensitive to changes made by others to the database that occurred after result set is created)
 
 
