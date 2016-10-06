@@ -36,7 +36,7 @@ Example: DriverManager.registerDriver( mydriver );
 * _ResultSet.TYPE_SCROLL_INSENSITIVE_ (the cursor can move both forward and backward, and the result set is not sensitive to changes made by others to the database that occurred after result set is created)
 * _ResultSet.TYPE_scroll_SENSITIVE_ (he cursor can move both forward and backward, and the result set is sensitive to changes made by others to the database that occurred after result set is created)
 
-# Concurrency of ResultSet
+## Concurrency of ResultSet
 *_ResultSet.CONCUR_READ_ONLY_ (Creates a read-only result set. This is default)
 *_ResultSet.CONCUR_UPDATABLE_ (Creates a updateable result set)
 
