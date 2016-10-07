@@ -2,6 +2,7 @@
 **DROP COMMANDS**
 
 mysql> drop database [database name]; = To delete a database
+
 mysql> drop table [table name]; = To delete a table
 
 **SLECT COMMANDS**
