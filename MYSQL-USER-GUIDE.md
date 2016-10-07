@@ -1,9 +1,9 @@
                                              ## User Guide for MySQL
 **DROP COMMANDS**
 
-mysql> drop database [database name]; = To delete a database
+**mysql>** drop database [database name]; = To delete a database
 
-mysql> drop table [table name]; = To delete a table
+**mysql>** drop table [table name]; = To delete a table
 
 **SELECT COMMANDS**
 
