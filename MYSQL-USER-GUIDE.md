@@ -5,7 +5,7 @@ mysql> drop database [database name]; = To delete a database
 
 mysql> drop table [table name]; = To delete a table
 
-**SLECT COMMANDS**
+**SELECT COMMANDS**
 
 mysql> SELECT * FROM [table name]; To show all data in atable
 
