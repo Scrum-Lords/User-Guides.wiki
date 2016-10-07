@@ -7,6 +7,26 @@ Once on the Amazon Web Services page select EC2
 When in the EC2 Dashboard select new instance
 
 ## Step 1
-
+# Go to the EC2 dashboard
 * From the AWS dashboard, select EC2 to open the EC2 console
 * Go to the navigation bar at the top and select a region, the region selected is a key pair, when you launch in a specific region you need the key pair for that region to see any instances you have created
+
+## Step 2
+# Create instance
+* If this is your first instance you will have to select new instance to create a new instance.
+* If you have made other instances you can view them here under the view instances tab.
+* To create a new instance select the new instance butto.
+
+## Step 3
+# Select and AMI
+* Search for the AMI that you would like to use.
+* For example if you wanted a ubuntu setup you would search for something like this, ubuntu 16.04 hvm ssd 201609, you can search for AMI's under the community tab on the left hand side of the page.
+
+## Step 4
+# Choose and instance type
+* You will select what instance type you want based on how much data you will be using.
+* For example if you need more memory or vCPUs then you will want to choose a larger one but be wary as this will cost more to run than smaller instances.
+
+## Step 5
+# Configure instance details
+*
