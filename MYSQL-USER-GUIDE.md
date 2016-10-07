@@ -34,13 +34,7 @@ mysql> alter table [table name] drop index [colmn name];= Delete unique from tab
 
  mysqladmin -u root -p oldpassword newpassword = Update a root password 
 
- mysql -u root -p
-
-mysql> use mysql;
-
-mysql> grant usage on *.* to bob@localhost identified by 'passwd';
-
-mysql> flush privileges;= Allow the user "bob" to connect to the server from localhost using the password "passwd". Login as root. Switch to the MySQL db. Give privs. Update privs.
+mysql -u root -pmysql> use mysql;mysql> grant usage on *.* to bob@localhost identified by 'passwd';mysql> flush privileges;= Allow the user "bob" to connect to the server from localhost using the password "passwd". Login as root. Switch to the MySQL db. Give privs. Update privs.
 
 mysqladmin -u root password newpassword=Set a root password if there is on root password.
 
