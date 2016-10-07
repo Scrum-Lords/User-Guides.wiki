@@ -29,17 +29,17 @@ mysql> use mysql;
 mysql> grant usage on *.* to bob@localhost identified by 'passwd';
 mysql> flush privileges;= Allow the user "bob" to connect to the server from localhost using the password "passwd". Login as root. Switch to the MySQL db. Give privs. Update privs.
 
-# mysqladmin -u root password newpassword=Set a root password if there is on root password.
+mysqladmin -u root password newpassword=Set a root password if there is on root password.
 
 **BIN COMMANDS **
 
-# [mysql dir]/bin/mysqldump -u root -ppassword --opt >/tmp/alldatabases.sql = Dump all databases for backup. Backup file is sql commands to recreate all db's.
+ [mysql dir]/bin/mysqldump -u root -ppassword --opt >/tmp/alldatabases.sql = Dump all databases for backup. Backup file is sql commands to recreate all db's.
 
-# [mysql dir]/bin/mysqldump -u username -ppassword --databases databasename >/tmp/databasename.sql = Dump one database for backup.
+ [mysql dir]/bin/mysqldump -u username -ppassword --databases databasename >/tmp/databasename.sql = Dump one database for backup.
 
-# [mysql dir]/bin/mysqldump -c -u username -ppassword databasename tablename > /tmp/databasename.tablename.sql = Dump a table from a database.
+ [mysql dir]/bin/mysqldump -c -u username -ppassword databasename tablename > /tmp/databasename.tablename.sql = Dump a table from a database.
 
-# [mysql dir]/bin/mysql -u username -ppassword databasename < /tmp/databasename.sql = Restore database (or database table) from backup.
+ [mysql dir]/bin/mysql -u username -ppassword databasename < /tmp/databasename.sql = Restore database (or database table) from backup.
 **OTHER COMMANDS**
 
 create database [databasename];= TO Create a database
