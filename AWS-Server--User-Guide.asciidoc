@@ -29,4 +29,4 @@ When in the EC2 Dashboard select new instance
 
 ## Step 5
 # Configure instance details
-*
+* 
