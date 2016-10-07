@@ -31,7 +31,7 @@ mysql> flush privileges;= Allow the user "bob" to connect to the server from loc
 
 mysqladmin -u root password newpassword=Set a root password if there is on root password.
 
-**BIN COMMANDS **
+****BIN COMMANDS ****
 
  [mysql dir]/bin/mysqldump -u root -ppassword --opt >/tmp/alldatabases.sql = Dump all databases for backup. Backup file is sql commands to recreate all db's.
 
@@ -40,6 +40,7 @@ mysqladmin -u root password newpassword=Set a root password if there is on root 
  [mysql dir]/bin/mysqldump -c -u username -ppassword databasename tablename > /tmp/databasename.tablename.sql = Dump a table from a database.
 
  [mysql dir]/bin/mysql -u username -ppassword databasename < /tmp/databasename.sql = Restore database (or database table) from backup.
+
 **OTHER COMMANDS**
 
 create database [databasename];= TO Create a database
