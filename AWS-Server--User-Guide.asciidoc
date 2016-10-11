@@ -29,4 +29,39 @@ When in the EC2 Dashboard select new instance
 
 ## Step 5
 # Configure instance details
-* 
+* Usually you wont have to change the defaults at this step.
+* If you plan on using this server again, select the Enable termination protection.
+
+## Step 6
+# Add Storage
+* Select the size of the server (GiB)
+* Select the volume type for example the General Purpose SSD
+
+## Step 7
+# Tag Instance
+* Here you give your instance a name.
+* Along with naming it you also give it a value.
+
+## Step 8
+# Configure Security Group
+* First you select type of port.
+* Then the protocol of the port.
+* After that pick the port range.
+* Finally you pick the source for example any IP or a specific one.
+
+## Step 9
+# Review
+* Make sure all the settings are correct.
+* Select launch
+* Now you choose a key by selecting an existing one or making a new one.
+* Select view instances.
+
+## Step 10
+# Changing the Instance State
+* View instances.
+* Select the instance(s) you want to use.
+* Click on the actions dropdown menu.
+* Select instance state.
+* From here you can Start, Stop, Reboot, and Terminate.
+* Terminate will delete the instance.
+* When finish stop the instance.
