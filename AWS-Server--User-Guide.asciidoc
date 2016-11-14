@@ -1,6 +1,7 @@
 # AWS Server Guide
- What is AWS - Amazon Web Services (AWS) is a cloud service. It offers functionality and data storage, along with content delivery. It is intended to try and help businesses to grow.
+What is AWS - Amazon Web Services (AWS) is a cloud service. It offers functionality and data storage, along with content delivery. It is intended to try and help businesses to grow.
 
+## To get started using AWS do the following
 Sign into your AWS account and select open console.
 
 Once on the Amazon Web Services page select EC2
