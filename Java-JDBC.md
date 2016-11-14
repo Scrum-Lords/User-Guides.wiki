@@ -1,3 +1,7 @@
+Java JDBC is a java api that is able to access different kinds of tubular data, especial data stored in relational databases. The JDBC is a independent connection between the java language and a wide range of databases.
+
+***
+
 # Common Databases used:
 * MySQL DB
 * PostgreSQL DB
