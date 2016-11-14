@@ -1,4 +1,4 @@
-### AWS Server Guide
+# AWS Server Guide
 
 Sign into your AWS account and select open console.
 
