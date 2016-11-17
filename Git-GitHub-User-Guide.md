@@ -81,6 +81,10 @@ Git is an open source distributed version control system that facilitates GitHub
 
 **$ git pull** - downloads bookmark history and incorporates changes.
 
+###Example Image
+Here is an example of one of our group members (Rob Shea) using some basic git commands (push/commit) while working on his portfolio. 
+![Example Image](https://raw.githubusercontent.com/Scrum-Lords/User-Guides/master/Screenshot%20(9).png)
+
 
 
 
